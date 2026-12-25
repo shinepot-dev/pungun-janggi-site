@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pungun Janggi</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css"></head>
+<body><main><div class="top"><a href="./">Pungun Janggi · 풍운장기</a><span><a href="?lang=en">English</a> · <a href="?lang=ko">한국어</a> · <a href="?lang=ja">日本語</a></span></div>
+<article data-lang="ko"><div class="hero"><img src="icon.png" alt=""><h1>풍운장기</h1></div><div class=part>말들이 살아 움직이며 싸우는 한국 장기와 일본 장기. 열한 가지 그림, 다섯 단계의 컴퓨터, 묘수풀이 160문제, 그림 수업이 들어 있습니다.</div><div class=part>광고, 앱 내 구입, 계정이 없습니다. iPhone, iPad, Mac용.</div><p class="links"><a href="support.html">지원</a><a href="privacy.html">개인정보 처리방침</a></p><div class="shots"><img src="shots/ko-1.jpg" alt=""><img src="shots/ko-2.jpg" alt=""><img src="shots/ko-3.jpg" alt=""></div></article>
+<article data-lang="en"><div class="hero"><img src="icon.png" alt=""><h1>Pungun Janggi</h1></div><div class=part>Korean janggi and Japanese shogi with pieces that come alive and fight. Eleven painted styles, five computer levels, 160 mate puzzles and picture lessons.</div><div class=part>No ads, no in-app purchases, no account. For iPhone, iPad and Mac.</div><p class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></p><div class="shots"><img src="shots/en-1.jpg" alt=""><img src="shots/en-2.jpg" alt=""><img src="shots/en-3.jpg" alt=""></div></article>
+<article data-lang="ja"><div class="hero"><img src="icon.png" alt=""><h1>風雲将棋</h1></div><div class=part>駒が生きて戦う、日本の将棋と韓国将棋（チャンギ）。十一種類の絵、五段階のコンピューター、詰め問題160問、絵入りレッスンつき。</div><div class=part>広告、アプリ内課金、アカウントはありません。iPhone、iPad、Mac用。</div><p class="links"><a href="support.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></p><div class="shots"><img src="shots/ja-1.jpg" alt=""><img src="shots/ja-2.jpg" alt=""><img src="shots/ja-3.jpg" alt=""></div></article>
+</main><script>
+var asked = new URLSearchParams(location.search).get("lang"), l = (asked || navigator.language || "en").slice(0, 2);
+document.documentElement.lang = ["ko", "ja"].includes(l) ? l : "en";
+if (asked) document.querySelectorAll('a[href$=".html"], a[href="./"]').forEach(a => a.href += "?lang=" + l);
+</script></body></html>
